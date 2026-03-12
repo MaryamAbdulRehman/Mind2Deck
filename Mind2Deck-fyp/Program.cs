@@ -223,5 +223,6 @@ var webRoot = app.Environment.WebRootPath ?? Path.Combine(Directory.GetCurrentDi
 Directory.CreateDirectory(Path.Combine(webRoot, "Presentations"));
 Directory.CreateDirectory(Path.Combine(webRoot, "GeneratedImages"));
 Directory.CreateDirectory(Path.Combine(webRoot, "generated-videos"));
+// hi 
 
 app.Run();
